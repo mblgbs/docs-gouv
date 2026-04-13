@@ -145,8 +145,8 @@ Open <https://localhost:3000>
 Default credentials (development only):
 
 ```md
-username: impress
-password: impress
+username: administrateur
+password: 000
 ```
 
 ### Frontend development mode
